@@ -1,1 +1,0 @@
-Welcome to The Bootstrap Blog theme GitHub wiki!
