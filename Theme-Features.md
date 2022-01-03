@@ -1,5 +1,3 @@
-## Theme Features
-
 ### Read Me First section
 
 Here you can find quick links to most important sites like:
